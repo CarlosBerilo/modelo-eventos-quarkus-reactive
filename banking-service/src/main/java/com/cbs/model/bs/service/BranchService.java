@@ -10,10 +10,6 @@ import io.smallrye.mutiny.Uni;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 
-/**
- * Service for branch management.
- */
-
 @ApplicationScoped
 public class BranchService {
 
@@ -30,7 +26,6 @@ public class BranchService {
      * @param branch the branch entity to be published
      * @return {@code Uni<Branch>} a Uni emitting the created branch
      */
-
     public Uni<Branch> create(Branch branch) {
         Log.info("Processando requisição em branchService  create  :  " + branch.toString());
                 Branch newbranch = new Branch(
@@ -52,7 +47,6 @@ public class BranchService {
      * @param updatedBranch the updated branch data
      * @return {@code Uni<Branch>} a Uni emitting the updated branch
      */
-
     public Uni<Branch> update(Long id, Branch branchAlterada) {
         Log.info("Processando requisição em branchService  update  " + branchAlterada.toString());
         Branch branchUpdate = new Branch(
@@ -65,6 +59,5 @@ public class BranchService {
         );
         return branchUpdateProducer.update(branchUpdate);
     }
-
 }
 
