@@ -9,3 +9,4 @@ scrape_configs:
           - 'banking-service:8081'
           - 'banking-validation:8082'
           - 'banking-audit:8083'
+
