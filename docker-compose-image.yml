@@ -111,6 +111,7 @@ volumes:
   grafana_data:
     driver: local
 
+
 networks:
   quarkus-network:
     driver: bridge
