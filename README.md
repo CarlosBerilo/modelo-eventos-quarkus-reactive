@@ -66,7 +66,7 @@ Para compilar e executar o ambiente completo localmente, instale:
   * `./banking-service/.env/.env`
   * `./banking-validation/.env/.env`
   * `./banking-audit/.env/.env`
-
+  * 
 ---
 
 ## 3. Tecnologias e Dependências Principais
@@ -166,4 +166,3 @@ Para remover também os volumes persistidos:
 ```bash
 docker compose down -v
 ```
-
