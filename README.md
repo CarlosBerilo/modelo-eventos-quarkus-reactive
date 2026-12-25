@@ -1,7 +1,14 @@
 
-# Ecossistema Bancário Orientado a Eventos (`banking-*`)
+# Ecossistema Orientado a Eventos
 
-Projeto de microsserviços desenvolvido em **Java 21** e **Quarkus 3.15.1 (LTS)** para processamento, validação e auditoria assíncrona de eventos de agências bancárias (`Branch`) utilizando **Apache Kafka** e monitoramento com **Prometheus** e **Grafana**.
+Projeto de microsserviços desenvolvido em **Java 21** e **Quarkus 3.15.1 (LTS)** para processamento, validação e auditoria assíncrona de eventos de cadastro agências.
+O objetivo é mostrar o funcionamento de um fluxo usando:
+- Java 21
+- Quarkus
+- Kafka
+- KafDrop
+- Grafana
+- Arquitetura Orientada a Eventos (EDA) 
 
 ---
 
